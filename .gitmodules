@@ -1,0 +1,8 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/yjaveria3-netizen/BeautyKit-Frontend.git
+    branch = main
+[submodule "backend"]
+	path = backend
+	url = https://github.com/yjaveria3-netizen/BeautyKit-Backend.git
+    branch = main
