@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
